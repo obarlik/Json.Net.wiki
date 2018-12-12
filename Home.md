@@ -76,24 +76,24 @@ petJson's value:
   
 ***
 
-  `T Json.Deserialize<T>(string json, params IJsonConverter[] converters)`
+`T Json.Deserialize<T>(string json, params IJsonConverter[] converters)`
   
-  #### Description
-  Deserializes an object from a JSON text.
+#### Description
+Deserializes an object from a JSON text.
   
-  #### Parameters
-  T : Deserialized object's type
-  json : JSON text
-  converters : Custom converters. Default: empty
+#### Parameters
+T : Deserialized object's type
+json : JSON text
+converters : Custom converters. Default: empty
   
 ***
 
-  ### Converter interface
+### Converter interface
 ```
-   public interface IJsonConverter
-   {
-       Type GetConvertingType();
-       string Serializer(object obj);
-       object Deserializer(string txt);
-   }
+public interface IJsonConverter
+{
+  Type GetConvertingType();
+  string Serializer(object obj);
+  object Deserializer(string txt);
+}
 ```  
