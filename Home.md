@@ -43,24 +43,23 @@ petJson's value:
 ### Custom type converters
 You can define and use custom type converters to control serialization/deserialization.
 ```
-var dateConverter = new JsonConverter<DateTime>(
-                    dt => dt.ToString("yyyy'-'MM'-'dd'T'HH':'mm':'ss", CultureInfo.InvariantCulture),
-                    s => DateTime.ParseExact(s, "yyyy'-'MM'-'dd'T'HH':'mm':'ss", CultureInfo.InvariantCulture));
+var dateConverter = 
+  new JsonConverter<DateTime>(
+    dt => dt.ToString("yyyy'-'MM'-'dd'T'HH':'mm':'ss", CultureInfo.InvariantCulture),
+    s => DateTime.ParseExact(s, "yyyy'-'MM'-'dd'T'HH':'mm':'ss", CultureInfo.InvariantCulture));
   
 var petJson = Json.Serialize(originalPet, false, dateConverter);
 ```
 
 petJson's value:
-
 ```
 {"id":1,"name":"gucci","birth":"2018-12-12T14:13:46","alive":true,"gender":1,"dictType":{"Key1":"Value1","Key2":"Value2"},"intArray":[1,2,3]}
 ```
 
-
 ## Reference:
 
 ### Name space
-`using Json.Net;`
+  `using Json.Net;`
 
 ### Methods
 ***
@@ -75,16 +74,15 @@ petJson's value:
   converters : Custom type converters. Default: empty
   
 ***
-
-`T Json.Deserialize<T>(string json, params IJsonConverter[] converters)`
+  `T Json.Deserialize<T>(string json, params IJsonConverter[] converters)`
   
-#### Description
-Deserializes an object from a JSON text.
+  #### Description
+  Deserializes an object from a JSON text.
   
-#### Parameters
-T : Deserialized object's type
-json : JSON text
-converters : Custom converters. Default: empty
+  #### Parameters
+  T : Deserialized object's type
+  json : JSON text
+  converters : Custom converters. Default: empty
   
 ***
 
