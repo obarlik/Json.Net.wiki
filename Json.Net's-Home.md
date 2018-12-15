@@ -15,3 +15,5 @@ Not the fastest, but not too bad.
 |Newtonsoft.Json|5.50µs|8.80µs|
 |**Json.Net**|13.70µs|18.10µs|
 |Microsoft|11.60µs|27.20µs|
+
+![image png 3897-124](http://www.image-share.com/upload/3897/124.png)
