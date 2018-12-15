@@ -4,8 +4,10 @@ A Minimalistic JSON handler
 This library is written in the name of simplicity.
 
 You can access usage reference file here >> [README.md](https://github.com/obarlik/Json.Net/blob/master/README.md)
+***
+Latest benchmark results, comparing against famous libraries.
 
-Latest benchmark results, comparing against famous libraries.Not the fastest, but not too bad.
+Not the fastest, but not too bad.
 
 |Library|Serialization|Deserialization|
 |---|---:|---:|
