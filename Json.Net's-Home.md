@@ -9,9 +9,9 @@ Not the fastest, but not too bad.
 
 |Library|Serialization|Deserialization|
 |---|---:|---:|
-|Jil|1.70µs|2.00µs|
-|Newtonsoft.Json|5.50µs|8.80µs|
-|**Json.Net**|13.70µs|18.10µs|
-|Microsoft|11.60µs|27.20µs|
+|Jil|1.60µs|2.00µs|
+|Newtonsoft.Json|5.30µs|8.70µs|
+|**Json.Net**|13.40µs|15.10µs|
+|Microsoft|11.20µs|24.90µs|
 
-![image png 3897-124](http://www.image-share.com/upload/3897/124.png)
+![image png 3897-124](https://ibb.co/3Nqmmsf)
