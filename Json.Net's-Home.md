@@ -11,7 +11,7 @@ Not the fastest, but not too bad.
 |---|---:|---:|
 |Jil|1.60µs|2.00µs|
 |Newtonsoft.Json|5.30µs|8.70µs|
-|**Json.Net**|13.40µs|15.10µs|
+|**Json.Net**|**13.40µs**|**15.10µs**|
 |Microsoft|11.20µs|24.90µs|
 
 ![Json-Net-Comparison></a>](https://i.ibb.co/wWXhhLJ/Json-Net-Comparison.png)
