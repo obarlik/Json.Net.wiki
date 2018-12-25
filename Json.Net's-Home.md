@@ -2,7 +2,7 @@
 A Minimalistic JSON handler  
 This library is written in the name of simplicity.
 
-Download NuGet package from here >> [Json.Net @ Nuget Gallery](https://www.nuget.org/packages/Json.Net)
+Download NuGet package from here >> [Json.Net @ Nuget Gallery](https://www.nuget.org/packages/Json.Net)  
 Usage reference file is here >> [README.md](https://github.com/obarlik/Json.Net/blob/master/README.md)
 ***
 Latest benchmark results, comparing against famous libraries.  
