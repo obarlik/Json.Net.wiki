@@ -13,6 +13,6 @@ Not the fastest, but not too bad.
 |Jil 2.16.0|1.60µs|2.20µs|
 |Newtonsoft.Json 12.0.1|5.20µs|8.90µs|
 |**Json.Net 1.0.15**|**14.40µs**|**14.00µs**|
-|.NET 4.7.2|11.10µs|25.80µs|
+|Microsoft.NET Core 2.2.0|11.10µs|25.80µs|
 
 ![Json-Net-Comparison></a>](https://i.ibb.co/fq5bs4x/Json-Net-Comparison.png)
