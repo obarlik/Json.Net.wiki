@@ -15,4 +15,4 @@ Not the fastest, but not too bad.
 |**Json.Net 1.0.15**|**17.90µs**|**15.20µs**|
 |.NET 4.7.2|11.30µs|24.20µs|
 
-![Json-Net-Comparison></a>](https://i.ibb.co/wWXhhLJ/Json-Net-Comparison.png)
+![Json-Net-Comparison></a>](https://i.ibb.co/xfRy1XT/Json-Net-Comparison2.png)
