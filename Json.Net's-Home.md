@@ -10,9 +10,9 @@ Not the fastest, but not too bad.
 
 |Library|Serialization|Deserialization|
 |---|---:|---:|
-|Jil 2.16.0|1.60µs|2.10µs|
-|Newtonsoft.Json 12.0.1|5.20µs|8.80µs|
-|**Json.Net 1.0.15**|**17.90µs**|**15.20µs**|
-|.NET 4.7.2|11.30µs|24.20µs|
+|Jil 2.16.0|1.60µs|2.20µs|
+|Newtonsoft.Json 12.0.1|5.20µs|8.90µs|
+|**Json.Net 1.0.15**|**14.40µs**|**14.00µs**|
+|.NET 4.7.2|11.10µs|25.80µs|
 
-![Json-Net-Comparison></a>](https://i.ibb.co/f9T71gN/Json-Net-Comparison2.png)
+![Json-Net-Comparison></a>](https://i.ibb.co/fq5bs4x/Json-Net-Comparison.png)
